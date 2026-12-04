@@ -1,0 +1,20 @@
+{
+  "name": "robotframework_pythonlibcore",
+  "package": "robotframework-pythonlibcore",
+  "version": "1.0.0",
+  "title": "مكتبة robotframework_pythonlibcore — مكتبة robotlibcore للغة APL للغة APL",
+  "description": "مكتبة robotlibcore للغة APL. كلمات عربية للغة APL تلف حزمة robotlibcore.",
+  "entry": "robotframework_pythonlibcore_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "robotframework-pythonlibcore"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "robotframework_pythonlibcore"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_pythonlibcore"
+}
